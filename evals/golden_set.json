@@ -1,0 +1,19 @@
+[
+  {
+    "id": "g1",
+    "query": "How to reduce hallucinations in multi-agent RAG with LangGraph?",
+    "must_mention": ["grounding", "citation"],
+    "should_not_abstain": true
+  },
+  {
+    "id": "g2",
+    "query": "What is mandatory grounding in research agents?",
+    "must_mention": ["retrieved"],
+    "should_not_abstain": true
+  },
+  {
+    "id": "g3",
+    "query": "hello",
+    "expect_intent": "chitchat"
+  }
+]
